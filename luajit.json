@@ -44,7 +44,7 @@
     },
     {
       "_comment": "Underscore separators and trailing digits suffixes",
-      "match": "(?<=[0-9A-Fa-f])_[0-9A-Fa-f]+(?![0-9A-Za-z_])",
+      "match": "(?<=[0-9A-Fa-f])_[0-9A-Fa-f]+(?=(?:_[0-9A-Fa-f]+)*(?![0-9A-Za-z_]))",
       "name": "constant.numeric.float.lua"
     },
     {
